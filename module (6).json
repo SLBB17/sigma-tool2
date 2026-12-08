@@ -1,0 +1,9 @@
+{
+  "id": "calc",
+  "name": "Calculatrice",
+  "icon": "🧮",
+  "description": "Calculs rapides, au clavier ou au toucher.",
+  "version": "1.0.0",
+  "order": 30,
+  "api": 1
+}

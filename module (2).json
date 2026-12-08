@@ -1,0 +1,9 @@
+{
+  "id": "mon-module",
+  "name": "Mon module",
+  "icon": "🧩",
+  "description": "Ce que fait mon module, en une phrase.",
+  "version": "1.0.0",
+  "order": 100,
+  "api": 1
+}

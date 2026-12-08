@@ -1,0 +1,9 @@
+{
+  "id": "mdp",
+  "name": "Mots de passe",
+  "icon": "🔑",
+  "description": "Génère des mots de passe aléatoires et solides.",
+  "version": "1.0.0",
+  "order": 10,
+  "api": 1
+}

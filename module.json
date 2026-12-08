@@ -1,0 +1,9 @@
+{
+  "id": "coffre",
+  "name": "Coffre",
+  "icon": "🗄️",
+  "description": "Range chaque mot de passe avec son lien, chiffré par un mot de passe maître.",
+  "version": "1.0.0",
+  "order": 50,
+  "api": 1
+}

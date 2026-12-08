@@ -1,0 +1,9 @@
+{
+  "id": "qr",
+  "name": "QR code",
+  "icon": "🔳",
+  "description": "Crée un QR code à partir d'un lien ou d'un texte, hors ligne.",
+  "version": "1.0.0",
+  "order": 40,
+  "api": 1
+}

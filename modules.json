@@ -1,0 +1,80 @@
+{
+  "links": [
+    {
+      "name": "Sigma Chat",
+      "url": "https://sigma-chat2.onrender.com"
+    }
+  ],
+  "modules": [
+    {
+      "id": "mdp",
+      "name": "Mots de passe",
+      "icon": "🔑",
+      "description": "Génère des mots de passe aléatoires et solides.",
+      "version": "1.0.0",
+      "order": 10,
+      "api": 1,
+      "entry": "modules/mdp/module.js",
+      "files": [
+        "modules/mdp/module.js",
+        "modules/mdp/module.json"
+      ]
+    },
+    {
+      "id": "texte",
+      "name": "Texte",
+      "icon": "📝",
+      "description": "Mots, caractères, phrases et temps de lecture.",
+      "version": "1.0.0",
+      "order": 20,
+      "api": 1,
+      "entry": "modules/texte/module.js",
+      "files": [
+        "modules/texte/module.js",
+        "modules/texte/module.json"
+      ]
+    },
+    {
+      "id": "calc",
+      "name": "Calculatrice",
+      "icon": "🧮",
+      "description": "Calculs rapides, au clavier ou au toucher.",
+      "version": "1.0.0",
+      "order": 30,
+      "api": 1,
+      "entry": "modules/calc/module.js",
+      "files": [
+        "modules/calc/module.js",
+        "modules/calc/module.json"
+      ]
+    },
+    {
+      "id": "qr",
+      "name": "QR code",
+      "icon": "🔳",
+      "description": "Crée un QR code à partir d'un lien ou d'un texte, hors ligne.",
+      "version": "1.0.0",
+      "order": 40,
+      "api": 1,
+      "entry": "modules/qr/module.js",
+      "files": [
+        "modules/qr/module.js",
+        "modules/qr/module.json"
+      ]
+    },
+    {
+      "id": "coffre",
+      "name": "Coffre",
+      "icon": "🗄️",
+      "description": "Range chaque mot de passe avec son lien, chiffré par un mot de passe maître.",
+      "version": "1.0.0",
+      "order": 50,
+      "api": 1,
+      "entry": "modules/coffre/module.js",
+      "files": [
+        "modules/coffre/module.js",
+        "modules/coffre/module.json"
+      ]
+    }
+  ]
+}

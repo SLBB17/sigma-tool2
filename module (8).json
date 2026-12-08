@@ -1,0 +1,9 @@
+{
+  "id": "texte",
+  "name": "Texte",
+  "icon": "📝",
+  "description": "Mots, caractères, phrases et temps de lecture.",
+  "version": "1.0.0",
+  "order": 20,
+  "api": 1
+}
